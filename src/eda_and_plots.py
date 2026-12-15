@@ -63,7 +63,8 @@ def main() -> None:
     axes[0].set_ylabel("Delay >5 Min (%)")
 
     top_routes = (
-        df.groupby("route_pair", as_index=False)
+        df[df["station_name"] != df["final_destination_station"]]
+        .groupby("route_pair", as_index=False)
         .agg(trips=("id", "count"), delay_rate=("is_delayed_gt5", "mean"))
         .query("trips >= 50")
         .sort_values("delay_rate", ascending=False)
