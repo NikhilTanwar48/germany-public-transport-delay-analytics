@@ -1,0 +1,26 @@
+{
+  "best_model": "XGBoost",
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "f1_score": 0.4197,
+      "precision": 0.3073,
+      "recall": 0.6614,
+      "roc_auc": 0.7451
+    },
+    {
+      "model": "Random Forest",
+      "f1_score": 0.4317,
+      "precision": 0.3192,
+      "recall": 0.6669,
+      "roc_auc": 0.7646
+    },
+    {
+      "model": "XGBoost",
+      "f1_score": 0.4441,
+      "precision": 0.3285,
+      "recall": 0.685,
+      "roc_auc": 0.7747
+    }
+  ]
+}
